@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tryrunon1-wq.github.io/rent-vs-jeonse/sitemap.xml
